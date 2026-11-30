@@ -15,10 +15,10 @@ export const serviceAreas = [
     inPerson: true,
     wbSlug: 'olympia-wa',
     blurb: 'State capital with a mix of government contractors, nonprofits and downtown retail.',
-    title: 'HR, Payroll & Zoho Consulting in Olympia, WA',
+    title: 'Olympia, WA HR & Payroll Services for Small Business',
     metaDescription:
-      'Fractional HR, payroll and Zoho One setup for Olympia small businesses — handbooks, Washington payroll compliance and Olympia B&O questions, from our Rochester office.',
-    h1: 'HR, payroll and Zoho support for Olympia employers',
+      'Fractional HR, payroll and Zoho One for Olympia small businesses. Handbooks, Washington payroll compliance and Olympia city B&O help. Meet in person or remotely.',
+    h1: 'HR and payroll services for Olympia small businesses',
     intro: [
       "Olympia small businesses hire in the same market as state government — and state jobs come with structured pay, written policies and generous leave. For a ten-person nonprofit, a downtown restaurant or a firm that contracts with state agencies, that's the bar job candidates compare you to.",
       "We give Olympia employers that same structure without a full-time HR hire: clear offer letters and handbooks, payroll that handles Washington's leave and insurance programs correctly, and a Zoho system that keeps hiring, scheduling and client records in one place.",
@@ -37,6 +37,36 @@ export const serviceAreas = [
         desc: 'Small Olympia employers often lose candidates over unclear leave, schedules or advancement. A written paid sick leave notice, a simple pay structure and a handbook go a long way — and Washington already requires you to tell employees about their sick leave rights.',
       },
     ],
+    extras: {
+      whoWeServeHeading: 'Olympia businesses we work with',
+      whoWeServe: [
+        { title: 'Nonprofits and associations', desc: 'Small teams that need written policies, correct payroll and clean records without a full-time administrator. We have nonprofit experience and handle everything we do for small businesses.' },
+        { title: 'State-contracting and professional firms', desc: 'Consultants, lobbyists, engineers and other firms that work alongside state agencies and compete with state employers for the same staff.' },
+        { title: 'Downtown retail, restaurants and services', desc: 'Employers with hourly staff, tips, schedules and seasonal hiring, where payroll and leave mistakes add up quickly.' },
+        { title: 'Trades and home-based businesses', desc: 'Owners hiring a first employee or bringing on contractors, who need the registrations and classification right from day one.' },
+      ],
+      stepsHeading: 'How working with us from Rochester works',
+      steps: [
+        { title: 'Free consultation', desc: 'We meet at your Olympia business, at our Rochester office, or by video, and look at your team, payroll setup and what is causing the most headaches.' },
+        { title: 'Setup', desc: 'We register or confirm your state payroll accounts, set up payroll through Cascade Payroll or Gusto, and put your core HR documents in place.' },
+        { title: 'Ongoing support', desc: 'Payroll runs, HR questions and Zoho changes are handled remotely, so you are never waiting on a visit. We come to Olympia when a meeting helps.' },
+      ],
+      checklistHeading: 'Olympia employer checklist',
+      checklist: [
+        'State business license with the Olympia city endorsement',
+        'Revenue tracked by location, so Olympia receipts are easy to separate',
+        'ESD, L&I and Paid Family & Medical Leave accounts set up before your first hire',
+        'A written paid sick leave notice and an offer letter for every new hire',
+        'A clear contractor-or-employee decision for every worker you pay',
+      ],
+      readMoreHeading: 'Guides for Washington employers',
+      readMore: [
+        { title: 'Hiring Your First Employee in Washington State', href: '/blog/hiring-your-first-employee-in-washington-state' },
+        { title: 'Independent Contractor or Employee? How Washington Decides', href: '/blog/independent-contractor-vs-employee-washington' },
+        { title: 'How to Form an LLC in Washington State', href: '/blog/how-to-form-an-llc-in-washington-state' },
+        { title: 'Small Business Payroll: A Complete Guide', href: '/blog/small-business-payroll-guide' },
+      ],
+    },
     faqs: [
       {
         question: 'Does my Olympia business owe the city B&O tax?',
@@ -47,6 +77,26 @@ export const serviceAreas = [
         question: 'Can you meet with us in Olympia?',
         answer:
           "Yes. Olympia is a short drive from our Rochester office, so we can meet at your business or ours. Day-to-day work — payroll runs, HR questions, Zoho changes — happens remotely so you're never waiting on a visit.",
+      },
+      {
+        question: 'Do you have an office in Olympia?',
+        answer:
+          'Our Washington office is in Rochester, about a half hour south. We meet Olympia clients at their business or ours, or by video, and handle payroll, HR and Zoho work remotely.',
+      },
+      {
+        question: 'How much does payroll and HR cost for an Olympia small business?',
+        answer:
+          'Our HR & Payroll plan starts at $250 a month for your first 2 employees. Payroll provider fees are separate and paid directly to the provider. We give you a clear quote after a free consultation.',
+      },
+      {
+        question: 'What do I need to set up before hiring my first employee in Olympia?',
+        answer:
+          'You need payroll accounts with ESD and L&I, Paid Family & Medical Leave reporting, new hire reporting, and a written paid sick leave notice. We set these up and keep them current. Our guide to hiring your first employee in Washington walks through each step.',
+      },
+      {
+        question: 'Can you help with HR for a small Olympia nonprofit?',
+        answer:
+          'Yes. We handle handbooks, policies, payroll and HR questions for nonprofits the same way we do for any small business, and we have nonprofit experience.',
       },
       {
         question: 'Where do I get bookkeeping in Olympia?',
