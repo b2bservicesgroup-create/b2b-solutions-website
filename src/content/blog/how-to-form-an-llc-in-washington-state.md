@@ -19,7 +19,7 @@ Before the how, it's worth understanding the why. An LLC offers several meaningf
 
 **Personal liability protection.** If your business is sued or can't pay its debts, your personal assets — your home, savings, vehicle — are generally protected. Without an LLC, those assets can be at risk.
 
-**Tax flexibility.** By default, a single-member LLC is taxed as a sole proprietor and a multi-member LLC is taxed as a partnership. But you can elect to be taxed as an S-Corp, which can reduce self-employment taxes once your business reaches a certain income level. Talk to a CPA about what makes sense for your situation.
+**Tax flexibility.** By default, a single-member LLC is taxed as a sole proprietor and a multi-member LLC is taxed as a partnership. But you can elect to be taxed as an S-Corp, which can reduce self-employment taxes once your business reaches a certain income level. Talk to a CPA about what makes sense for your situation. For a side-by-side example, see [Sole Proprietorship vs. LLC vs. S Corp](/blog/sole-proprietorship-vs-llc-vs-s-corp).
 
 **Credibility.** Having "LLC" after your business name signals that you're serious. It can help when opening a business bank account, applying for contracts, or working with larger clients who want to verify they're dealing with a legitimate entity.
 
