@@ -87,6 +87,8 @@ The result: you get to focus on the work that actually grows your business, whil
 
 ## Ready to Hire?
 
+Not sure the person you're bringing on should be an employee at all? Read how Washington decides between an [independent contractor and an employee](/blog/independent-contractor-vs-employee-washington) before you commit.
+
 If you're preparing to bring on your first employee — or you've already hired and want to make sure everything's set up correctly — B2B Solutions can take onboarding and ongoing HR compliance off your plate. [Reach out for a consultation](/contact) and let's get your first hire done right.
 
 ---
