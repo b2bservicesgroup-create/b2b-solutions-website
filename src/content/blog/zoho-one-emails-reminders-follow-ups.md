@@ -27,6 +27,22 @@ Zoho One bundles the apps that talk to customers. Each has a different job:
 
 Email needs nothing extra. A new lead can get a welcome message the minute they fill out a form. A quote that sits unanswered for three days can trigger a reminder to you and a polite nudge to the customer. A finished job can send a thank-you and a request for a review. Every message is logged on the customer's record, so anyone on your team can see what was sent and when.
 
+## What is already included
+
+Each of these is part of Zoho One today. None of it needs another license, only setup:
+
+- **Appointment reminders.** Zoho can send a confirmation when an appointment is set and reminders before it, for estimate visits, site visits and warranty calls.
+- **Follow-up emails.** A follow-up goes out when a quote has gone unanswered, when a deal changes stage or when a new lead comes in, and a task is created for your team at the same time.
+- **Review requests.** When a job is marked complete, a thank-you with a link to your Google review page can go out a few days later.
+- **Thank-you emails.** Sent when a customer signs, books, pays or finishes a job.
+- **Payment reminders.** Zoho Books sends the invoice, a reminder before the due date and follow-ups when it is overdue, repeating until it is paid.
+- **Email campaigns.** Zoho Campaigns can send newsletters, promotions and email series to lists built from your CRM contacts.
+- **Seasonal reminders.** A yearly reminder, such as a spring gutter cleaning or a fall roof check, goes to the customers who had that service.
+- **Call logging.** Calls can be entered by hand today. Once a phone system such as RingCentral is connected, calls are logged to the customer record automatically.
+- **Contracts and signatures.** Zoho Sign sends contracts for e-signature and files the signed copy on the customer record.
+
+The work is in the setup: writing the messages, choosing what triggers each one and testing before customers see it. Most of the pieces are already in your subscription, so many of these can be planned and put in place with minimal effort. Zoho One lists at about $45 per employee per month.
+
 ## Texting with RingCentral and Zoho CRM
 
 Texting is not part of the setup today. When you are ready, it runs through RingCentral connected to Zoho CRM:
@@ -36,7 +52,7 @@ Texting is not part of the setup today. When you are ready, it runs through Ring
 - Business texting in the US requires A2P 10DLC registration. Plan for that before you launch.
 - Customers need to agree to receive texts, so we put a simple opt-in in place first.
 
-We use RingCentral with Zoho CRM at B2B Solutions, and calls are logged on the contact record. We are still comparing ways to connect texting, and we would set up the one that fits your business.
+We use RingCentral with Zoho CRM at B2B Solutions, and calls are logged on the contact record. We are still comparing ways to connect texting, and we would set up the one that fits your business. RingCentral is one phone system that works with Zoho, and others can connect too. To move sooner, choose a new business number or move your current company cell number over, decide how many lines you need (one per employee who needs phone service), and we connect it to Zoho CRM.
 
 ## Customized to the way you work
 
