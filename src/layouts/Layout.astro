@@ -147,6 +147,21 @@ const localBusinessSchema = {
       'https://connect.facebook.net/en_US/fbevents.js');
       fbq('init', '328268926787055');
       fbq('track', 'PageView');
+
+      // Conversion events. The contact form posts straight to Zoho, so its submit
+      // is tracked as Lead; /get-started (assessment) clicks are Lead; clicks to
+      // Zoho Bookings are Schedule.
+      document.addEventListener('submit', function (e) {
+        var f = e.target;
+        if (typeof fbq === 'function' && f && f.action && f.action.indexOf('forms.zohopublic.com') !== -1) fbq('track', 'Lead');
+      }, true);
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a || typeof fbq !== 'function') return;
+        var href = a.getAttribute('href') || '';
+        if (/^\/get-started\/?(\?|#|$)/.test(href)) fbq('track', 'Lead');
+        else if (href.indexOf('zohobookings.com') !== -1) fbq('track', 'Schedule');
+      });
     </script>
     <noscript>
       <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=328268926787055&ev=PageView&noscript=1" alt="" />
