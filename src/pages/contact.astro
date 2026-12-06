@@ -2,6 +2,10 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+
+// Contact form is temporarily OFF (spam submissions, Dec 2026).
+// Set to true to bring the form back once spam protection is in place.
+const formEnabled = false;
 ---
 
 <Layout
@@ -9,8 +13,8 @@ import Footer from '../components/Footer.astro';
   description="Get in touch with B2B Solutions. We serve small businesses in Rochester, WA, Cedar Rapids, IA, and nationwide."
 >
   <Fragment slot="head">
-    <link rel="stylesheet" href="/zoho/form.css" />
-    <script is:inline src="/zoho/validation.js"></script>
+    {formEnabled && <link rel="stylesheet" href="/zoho/form.css" />}
+    {formEnabled && <script is:inline src="/zoho/validation.js"></script>}
   </Fragment>
 
   <Header />
@@ -22,7 +26,7 @@ import Footer from '../components/Footer.astro';
         <p class="text-blue-300 text-sm font-semibold uppercase tracking-wider mb-3">Let's Talk</p>
         <h1 class="text-4xl md:text-5xl font-bold mb-4">Contact B2B Solutions</h1>
         <p class="text-blue-100 text-lg leading-relaxed">
-          Ready to streamline your business? Fill out the form below or book a free consultation directly on our calendar.
+          Ready to streamline your business? Call, email, or book a free consultation directly on our calendar.
         </p>
       </div>
     </div>
@@ -31,6 +35,8 @@ import Footer from '../components/Footer.astro';
   <!-- Contact Form -->
   <section class="py-14 md:py-20 bg-gray-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    {formEnabled ? (
+      <div>
       <div class="max-w-2xl mx-auto text-center mb-10">
         <h2 class="text-3xl font-bold text-gray-900 mb-3">Send Us a Message</h2>
         <p class="text-gray-600 leading-relaxed">
@@ -386,6 +392,21 @@ import Footer from '../components/Footer.astro';
           var salesIQFieldsArray = [];
         </script>
       </div>
+      </div>
+    ) : (
+      <div>
+      <div class="max-w-2xl mx-auto text-center bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
+        <h2 class="text-2xl font-bold text-gray-900 mb-3">Our online contact form is temporarily unavailable</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          Please reach us by phone or email below, or book a free consultation on our calendar. We'll get back to you within one business day.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="https://b2bservicesgroup.zohobookings.com/#/b2bservicesgroup" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-800 transition-colors">Book a Free Consultation</a>
+          <a href="mailto:info@b2bsolutions.biz" class="inline-block border border-blue-700 text-blue-700 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors">Email Us</a>
+        </div>
+      </div>
+      </div>
+    )}
     </div>
   </section>
 
