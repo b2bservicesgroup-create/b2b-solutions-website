@@ -1,4 +1,5 @@
 ---
+import HolidayHoursBanner from '../components/HolidayHoursBanner.astro';
 interface Props {
   title: string;
   /** Full <title> override. When omitted, the title is "{title} | B2B Solutions". */
@@ -183,6 +184,7 @@ const localBusinessSchema = {
         window.location.replace('/admin/' + hash);
       }
     </script>
+    <HolidayHoursBanner />
     <slot />
     <script is:inline>
       if (window.netlifyIdentity) {
