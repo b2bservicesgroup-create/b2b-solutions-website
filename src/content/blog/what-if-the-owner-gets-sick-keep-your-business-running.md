@@ -5,6 +5,7 @@ description: "What happens to a small business when the owner gets sick? Learn h
 pubDate: 2026-12-19
 author: "B2B Solutions"
 category: "Operations"
+heroImage: "/blog/owner-continuity-hero.png"
 tags: ["Business Continuity", "Small Business", "Procedures", "Zoho", "Operations"]
 ---
 
