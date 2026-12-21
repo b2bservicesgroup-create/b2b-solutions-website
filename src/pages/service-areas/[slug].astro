@@ -14,7 +14,7 @@ export function getStaticPaths() {
 const { area } = Astro.props;
 const {
   city, state, stateAbbr, county, region, slug, inPerson, wbSlug,
-  title, metaDescription, h1, intro, localRules, faqs, sources,
+  title, metaDescription, h1, intro, localRules, faqs, sources, extras,
 } = area;
 
 const isWA = region === 'washington';
@@ -76,11 +76,14 @@ const schema = {
     addressRegion: office.abbr,
     addressCountry: 'US',
   },
-  areaServed: {
-    '@type': 'City',
-    name: city,
-    containedInPlace: { '@type': 'AdministrativeArea', name: `${county}, ${state}` },
-  },
+  areaServed: [
+    {
+      '@type': 'City',
+      name: city,
+      containedInPlace: { '@type': 'AdministrativeArea', name: `${county}, ${state}` },
+    },
+    { '@type': 'AdministrativeArea', name: `${county}, ${state}` },
+  ],
   description: metaDescription,
 };
 
@@ -162,6 +165,22 @@ const faqSchema = {
       </div>
     </section>
 
+    {extras && (
+      <section class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-10">{extras.whoWeServeHeading}</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            {extras.whoWeServe.map(({ title, desc }) => (
+              <div class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                <h3 class="font-bold text-gray-900 mb-2">{title}</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
     <!-- Services -->
     <section class="py-16 md:py-20 bg-gray-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -206,6 +225,46 @@ const faqSchema = {
         </a>
       </div>
     </section>
+
+    {extras && (
+      <section class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-10">{extras.stepsHeading}</h2>
+          <ol class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {extras.steps.map(({ title, desc }, i) => (
+              <li class="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                <div class="text-blue-700 font-bold text-sm mb-2">Step {i + 1}</div>
+                <h3 class="font-bold text-gray-900 mb-2">{title}</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">{desc}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+      <section class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">{extras.checklistHeading}</h2>
+            <ul class="space-y-3">
+              {extras.checklist.map((item) => (
+                <li class="flex gap-3 text-gray-700">
+                  <svg class="w-5 h-5 text-blue-700 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">{extras.readMoreHeading}</h2>
+            <ul class="space-y-3">
+              {extras.readMore.map(({ title, href }) => (
+                <li><a href={href} class="text-blue-700 font-semibold hover:text-blue-800">{title}</a></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+    )}
 
     <!-- FAQ -->
     <section class="py-16 md:py-20 bg-gray-50">
